@@ -11,6 +11,8 @@ public class test {
 
             for (int b = 1; b < n; b++) {
 
+                int sum = a * a + b * b;
+
                 int c = (int) Math.sqrt(a * a + b * b);
 
                 if (c * c == sum && c < n) {
